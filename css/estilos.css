@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f9;
+    color: #333;
+}
+
+.cv-container {
+    display: flex;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #fff;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.cv-sidebar {
+    width: 30%;
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 20px;
+    text-align: center;
+}
+
+.cv-foto img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #ecf0f1;
+    margin-bottom: 15px;
+}
+
+.cv-sidebar h2 {
+    margin: 10px 0;
+}
+
+.cv-contacto, .cv-habilidades {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.cv-contacto h3, .cv-habilidades h3 {
+    border-bottom: 1px solid #ecf0f1;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.cv-contacto ul, .cv-habilidades ul {
+    list-style: none;
+    padding: 0;
+}
+
+.cv-contacto li, .cv-habilidades li {
+    margin: 5px 0;
+}
+
+.cv-contenido {
+    width: 70%;
+    padding: 30px;
+}
+
+.cv-contenido h2 {
+    border-bottom: 2px solid #2c3e50;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.cv-contenido article {
+    margin-bottom: 20px;
+}
+
+.cv-contenido h3 {
+    margin: 0;
+    color: #34495e;
+}
+
+.cv-contenido span {
+    font-size: 0.9em;
+    color: #7f8c8d;
+}
